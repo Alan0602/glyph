@@ -1,6 +1,6 @@
-# Magic Lamp
+# Glyph
 
-Magic Lamp is a modern, interactive web application that combines advanced 3D animations with a premium dark aesthetic. Built with Next.js 15 and React 19, it features a stunning "Neon Blue" theme and a suite of custom UI components designed to wow users.
+Glyph is a modern, interactive web application that combines advanced 3D animations with a premium dark aesthetic. Built with Next.js 15 and React 19, it features a stunning "Neon Blue" theme and a suite of custom UI components designed to wow users.
 
 ## 🚀 Features
 
