@@ -1,8 +1,65 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# Magic Lamp
 
-## Getting Started
+Magic Lamp is a modern, interactive web application that combines advanced 3D animations with a premium dark aesthetic. Built with Next.js 15 and React 19, it features a stunning "Neon Blue" theme and a suite of custom UI components designed to wow users.
 
-First, run the development server:
+## 🚀 Features
+
+-   **Immersive Hero Section**: Features a 3D Spline scene and a dynamic typewriter effect.
+-   **Interactive UI**: Custom components like `LightRays`, `DisplayCards`, and a performance-optimized custom cursor.
+-   **Premium Aesthetic**: A cohesive "Neon Blue" theme with glassmorphism effects and smooth gradients.
+-   **Responsive Design**: Fully optimized for all device sizes.
+-   **Modern Tech Stack**: Leveraging the latest in web technology for performance and developer experience.
+
+## 🛠️ Technology Stack
+
+-   **Framework**: [Next.js 15](https://nextjs.org/) (App Router)
+-   **Library**: [React 19](https://react.dev/)
+-   **Styling**: [Tailwind CSS](https://tailwindcss.com/), [Sass](https://sass-lang.com/)
+-   **Animations**:
+    -   [Framer Motion](https://www.framer.com/motion/)
+    -   [GSAP](https://greensock.com/gsap/)
+-   **3D Graphics**:
+    -   [@splinetool/react-spline](https://spline.design/)
+    -   [ogl](https://github.com/oframe/ogl)
+-   **Icons**: [Lucide React](https://lucide.dev/)
+-   **Utilities**: `clsx`, `tailwind-merge`
+
+## 📂 Project Structure
+
+The project source code is organized in the `src` directory:
+
+```
+src/
+├── app/                # Next.js App Router pages and layouts
+│   ├── globals.css     # Global styles and Tailwind directives
+│   ├── layout.tsx      # Root layout
+│   └── page.tsx        # Home page
+├── components/         # Reusable UI components
+│   ├── about/          # About section components
+│   ├── contact/        # Contact section components
+│   ├── home/           # Home page specific components (Hero, etc.)
+│   ├── services/       # Services section components
+│   ├── ui/             # Generic UI elements (Buttons, Cards, etc.)
+│   ├── CustomCursor.tsx # Custom cursor implementation
+│   ├── Footer.tsx      # Site footer
+│   └── Navbar.tsx      # Responsive navigation bar
+└── lib/                # Utility functions
+    └── utils.ts        # Helper functions (cn, etc.)
+```
+
+## 🏁 Getting Started
+
+First, install the dependencies:
+
+```bash
+npm install
+# or
+yarn install
+# or
+pnpm install
+```
+
+Then, run the development server:
 
 ```bash
 npm run dev
@@ -10,27 +67,17 @@ npm run dev
 yarn dev
 # or
 pnpm dev
-# or
-bun dev
 ```
 
 Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+## 📜 Scripts
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+-   `npm run dev`: Starts the development server.
+-   `npm run build`: Builds the application for production.
+-   `npm run start`: Starts the production server.
+-   `npm run lint`: Runs ESLint to check for code quality issues.
 
-## Learn More
+## 📄 License
 
-To learn more about Next.js, take a look at the following resources:
-
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
-
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
-
-## Deploy on Vercel
-
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+This project is licensed under the MIT License.
